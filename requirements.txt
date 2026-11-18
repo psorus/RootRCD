@@ -1,0 +1,20 @@
+# tested with Python 3.14 and the versions below
+torch>=2.4            # 2.13.0
+numpy>=1.26           # 2.4.3
+scipy>=1.13           # 1.17.1
+pandas>=2.2           # 2.3.3
+pyarrow>=15           # 23.0.1  (RCAEval parquet files)
+scikit-learn>=1.4     # 1.8.0
+statsmodels>=0.14     # 0.14.6
+networkx>=3.2         # 3.6.1
+dysts==0.96           # chaotic systems of the Chaotic prior (bank built once)
+numba>=0.59           # 0.65.0  (dysts)
+einops>=0.7           # 0.8.2
+jaxtyping>=0.2        # 0.3.11
+gluonts>=0.15         # 0.17.0  (TimeRCD generator)
+PyWavelets>=1.5       # 1.10.0
+PyYAML>=6
+tqdm>=4.66
+psutil>=5.9
+matplotlib>=3.8       # paper/ figures only
+# optional: wandb (training logs)
