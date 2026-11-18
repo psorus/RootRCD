@@ -4,7 +4,7 @@ Zero-shot anomaly detection **and root-cause localization** for multivariate tim
 transformer (117.9M parameters) pretrained only on synthetic data from four priors, which labels every
 (time step, channel) cell as normal, root cause or descendant.
 
-Code for the paper *(From Detection to Diagnosis: Towards Zero-Shot Root-Cause Localization of Time Series Anomalies)*.
+Code for the paper *From Detection to Diagnosis: Towards Zero-Shot Root-Cause Localization of Time Series Anomalies*.
 
 ## Layout
 
