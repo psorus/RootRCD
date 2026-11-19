@@ -29,14 +29,17 @@ DATASETS = ("causrca_probe", "causrca_hydraulics", "causrca_coolant",
 
 def samples(data, dataset):
     """yield name, x (T, C) float32, root (T, C) bool"""
+    parts = sorted(Path(data).glob(f"{dataset}.part*.npz"), key=lambda f: int(f.stem.rsplit("part", 1)[1]))
+    if dataset.startswith("aerca_"):           # large AERCA files are split by samples into <dataset>.part<i>.npz
+        for f in parts or [Path(data) / f"{dataset}.npz"]:
+            z = np.load(f, allow_pickle=False)
+            for x, root, i in zip(z["x"], z["root"], z["idx"]):
+                yield f"{dataset}_{int(i):04d}", x, root
+        return
     z = np.load(Path(data) / f"{dataset}.npz", allow_pickle=False)
-    if dataset.startswith("aerca_"):
-        for x, root, i in zip(z["x"], z["root"], z["idx"]):
-            yield f"{dataset}_{int(i):04d}", x, root
-    else:
-        for n in z["names"]:
-            n = str(n)
-            yield (n if n.startswith(dataset) else f"{dataset}_{n}"), z[f"x__{n}"], z[f"root__{n}"]
+    for n in z["names"]:
+        n = str(n)
+        yield (n if n.startswith(dataset) else f"{dataset}_{n}"), z[f"x__{n}"], z[f"root__{n}"]
 
 
 # ---------------------------------------------------------------- metrics (verbatim from rca_eval20.py)
@@ -116,7 +119,7 @@ def main():
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     summ = {}
     for ds in a.datasets:
-        if not (Path(a.data) / f"{ds}.npz").exists():
+        if not any(Path(a.data).glob(f"{ds}.npz")) and not any(Path(a.data).glob(f"{ds}.part*.npz")):
             print(f"{ds}: no data, skipped"); continue
         rows = {}
         for name, x, root in samples(a.data, ds):

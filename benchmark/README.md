@@ -11,7 +11,19 @@ Every sample has a documented root cause: a channel and a time interval. All met
 | `swat_a1` | SWaT A1 attacks (iTrust, request-gated: **not redistributed**) | 14 (19 attacks) | 5k-10k | 51 | attacked sensor/actuator over the official attack interval |
 | `dotime_wide` | DoTime dot-Wide-v1 v1.0.0 (Zenodo 10.5281/zenodo.23095147), first 1000 episodes | 1000 | 200 | 7-40 | intervention target(s) over the intervention window |
 
-## Build the data
+## Data
+`data/` contains the ready-to-use files for every dataset except SWaT (`sha256sum -c data/SHA256SUMS`).
+Large AERCA files are split by samples into `<dataset>.part<i>.npz` (under 50 MB each); `eval_external.samples()`
+reads the parts transparently. The data are derived from the original datasets, which belong to their authors:
+* causRCA: Apache-2.0, https://github.com/causalgraph/causRCA, https://doi.org/10.5281/zenodo.15876410
+* AERCA: generated with the authors' official code, https://github.com/hanxiao0607/AERCA
+* DoTime dot-Wide-v1 v1.0.0 (first 1000 episodes): https://github.com/thummd/dotime, https://doi.org/10.5281/zenodo.23095147
+  (CC-BY-4.0 per the DoTime documentation)
+
+Please cite the original datasets when you use them.
+
+SWaT is only available on request from iTrust (https://itrust.sutd.edu.sg/itrust-labs_datasets/) and is not
+included; rebuild it with the adapter below. All files can also be rebuilt from the original sources:
 ```
 python adapters/adapt_causrca.py <causRCA repo> data/
 python adapters/gen_aerca.py <AERCA repo> data/ [N=200]
@@ -28,6 +40,7 @@ Only `x` is ever an input; clean twins and attack labels are for label derivatio
 ## Evaluate a method
 ```
 python eval_external.py --method dev --out results/dev                    # most-deviating baseline, sanity check
+python eval_external.py --method dev --out results/dev --datasets causrca_probe   # subset (e.g. without SWaT)
 python eval_external.py --method my_module:score --out results/mine       # score(x: (T, C)) -> (T, C), higher = root
 ```
 Metrics per sample, averaged per dataset: CH@k, CellH@k, root-cell AP, and their exact random expectation (ties =
