@@ -18,3 +18,4 @@ Adding TimeRCD / DADA to the RCA curves: put `data/competitors/<TimeRCD|DADA>/<d
 with `ch_<Method>` (samples x channels) and `cell_<Method>` (samples x 100) arrays (same format as
 `tfm/results/rca20/*/<dataset>_curves.npz`; datasets cats, circa, rcaeval, pb2_{timercd,legacy,butterfly,chaotic}),
 then rerun fig_rca_curves.py. Colours are fixed (TimeRCD orange, DADA aqua).
+| fig_rca_external.py | rca_external_bars | external benchmark: CH@1 / CellH@10 per source (causRCA, AERCA = mean over datasets); data/external/*.csv |

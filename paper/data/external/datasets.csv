@@ -1,0 +1,13 @@
+dataset,family,n_samples,n_events,T_min,T_max,T_median,C_min,C_max,C_median,root_channels_mean,multi_root_fraction,root_cell_fraction,affected_channels_mean,affected_labels
+causrca_probe,causRCA,34,34,1577,2776,2303.0,9,9,9.0,1.2352941176470589,0.23529411764705882,0.042190806434851104,,none
+causrca_hydraulics,causRCA,41,41,1405,2703,1890.0,3,7,5.0,1.6585365853658536,0.5365853658536586,0.1432455460535318,,none
+causrca_coolant,causRCA,25,25,2024,3641,2702.0,4,5,5.0,2.24,1.0,0.16299592601267693,,none
+aerca_linear_ad1,AERCA,200,200,500,500,500.0,4,4,4.0,2.495,0.745,0.0012475,0.88,derived from paired clean series
+aerca_linear_ad10,AERCA,200,200,500,500,500.0,4,4,4.0,2.39,0.72,0.011950000000000002,0.96,derived from paired clean series
+aerca_nonlinear_ad1,AERCA,200,200,500,500,500.0,6,6,6.0,3.535,0.825,0.0011783333333333335,1.265,derived from paired clean series
+aerca_lorenz96_ad1,AERCA,200,200,2000,2000,2000.0,20,20,20.0,5.435,0.905,0.000135875,14.565,derived from paired clean series
+aerca_lorenz96_ad10,AERCA,200,200,2000,2000,2000.0,20,20,20.0,5.435,0.905,0.00135875,14.565,derived from paired clean series
+aerca_lotka_volterra_ad1,AERCA,200,200,1950,1950,1950.0,40,40,40.0,3.935,1.0,5.044871794871795e-05,10.42,derived from paired clean series
+aerca_lotka_volterra_ad10,AERCA,200,200,1950,1950,1950.0,40,40,40.0,3.935,1.0,0.000501025641025641,10.495,derived from paired clean series
+swat_a1,SWaT,14,19,5000,10000,5000.0,51,51,51.0,1.3571428571428572,0.21428571428571427,0.0035729241308379385,,none
+dotime_wide,DoTime,1000,1000,200,200,200.0,7,40,22.0,1.52,0.52,0.038210477949616066,14.673,derived from paired clean series

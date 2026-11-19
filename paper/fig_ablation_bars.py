@@ -94,3 +94,29 @@ def fig_delta_col(models, name):
 
 fig_delta_col({m: v.replace(" anomalies only", " only").replace("one anomaly / series", "one anomaly") for m, v in OTHER.items()},
               "abl_other_bars_delta_col")
+
+
+# column-width variant: absolute values, 2 x 2, control = grey bar on top + dashed line
+def fig_abs_col(models, name):
+    names = [CONTROL] + list(models)
+    labels = {CONTROL: "all priors (control)", **models}
+    fig, axs = plt.subplots(2, 2, figsize=(COL_W, 9.6), gridspec_kw=dict(wspace=0.1, hspace=0.36))
+    y = np.arange(len(names))[::-1]
+    for a, (met, title) in zip(axs.flat, PANELS):
+        v = np.array([value(m, met) for m in names])
+        a.barh(y, v, height=0.66, color=[MUTED] + [BLUE] * (len(names) - 1), edgecolor="white", linewidth=2)
+        a.axvline(v[0], color=INK, ls="--", lw=2, zorder=3)
+        hi = v.max() * 1.02
+        for yy, vv in zip(y, v):
+            a.text(vv - 0.02 * hi, yy, f"{vv:.2f}", va="center", ha="right", fontsize=15, color="white", zorder=4)
+        a.set_xlim(0, hi)
+        a.set_title(title.replace("\n", " "), fontsize=19)
+        a.set_yticks(y); a.set_yticklabels([labels[m] for m in names] if a in axs[:, 0] else [], fontsize=17)
+        a.tick_params(axis="y", length=0); a.tick_params(axis="x", labelsize=16); a.spines["left"].set_visible(False)
+        a.grid(axis="x"); a.set_axisbelow(True)
+        a.xaxis.set_major_locator(plt.MaxNLocator(3))
+    save(fig, name)
+
+
+fig_abs_col({m: v.replace(" anomalies only", " only").replace("one anomaly / series", "one anomaly") for m, v in OTHER.items()},
+            "abl_other_bars_col")
