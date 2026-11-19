@@ -41,7 +41,7 @@ def gvalue(dss, m, kind, k):
 
 def main():
     mets = [("ch", 1, "channel hit@1"), ("cell", 10, "cell hit@10")]
-    fig, axs = plt.subplots(2, 1, figsize=(COL_W, 7.4), gridspec_kw=dict(hspace=0.32))
+    fig, axs = plt.subplots(2, 1, figsize=(COL_W, 6.6), gridspec_kw=dict(hspace=0.32))
     x = np.arange(len(GROUPS)); w = 0.16
     for a, (kind, k, title) in zip(axs, mets):
         for j, m in enumerate(BARS):
