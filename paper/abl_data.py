@@ -43,13 +43,21 @@ def syn_row(model, metric):
     return v + [sum(MIX[p] * x for p, x in zip(PB, v))]
 
 
-REAL_RCA = ["cats", "circa", "rcaeval"]
+REAL_RCA = ["CATS", "CIRCA", "RCAEval", "causRCA", "AERCA", "SWaT", "DoTime"]   # the 7 sources of the external benchmark
+ABL_RCA_NAME = {"abl_all_e50": "All priors (control)", "abl21_short": "Short only", "abl21_long": "Long only",
+                "abl21_one_anom": "One anomaly", "abl21_no_lag": "No lag", "abl21_no_recon": "No recon. loss",
+                "abl21_unweighted": "Unweighted CE"}
 
 
 def real_ch1(model):
-    """root-cause channel hit@1 on real data (results/rca20/<model>, window 1000 for the ablations), mean over CATS / CIRCA / RCAEval"""
-    s = json.load(open(TFM / f"results/rca20/{model}/summary.json"))
-    return float(np.mean([s[d]["train20"]["CH@1"] for d in REAL_RCA]))
+    """root-cause channel hit@1 on the external benchmark (window 1000), mean over its 7 sources (multi-dataset sources
+    = mean over their datasets); data/ablations_rca = new_results_20261119/5_ablations_rca"""
+    import csv
+    rows = [r for r in csv.DictReader(open(ROOT / "data/ablations_rca/summary_per_family.csv"))
+            if r["model"] == ABL_RCA_NAME[model] and r["score"] == "p_root"]
+    v = {r["family"]: float(r["CH@1"]) for r in rows}
+    assert set(v) == set(REAL_RCA), (model, sorted(v))
+    return float(np.mean([v[f] for f in REAL_RCA]))
 
 
 def real(model, metric="VUS-PR"):

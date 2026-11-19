@@ -9,6 +9,7 @@ from style import *
 from rca_data import METHODS, curve
 
 ROWS = list(csv.DictReader(open(ROOT / "data/student_partbench2.csv")))
+EVB = list(csv.DictReader(open(ROOT / "data/event_baselines.csv")))   # compute_event_baselines.py: zmax / random, same protocol
 SPLITS = ["timercd", "legacy", "butterfly", "chaotic"]
 MODELS = ["ours", "TimeRCD", "DADA"]
 
@@ -90,7 +91,11 @@ def fig_hitk():
                     a.plot(np.arange(1, 101), c, color=col, ls=ls, lw=2.4)
                 a.set_xscale("log"); a.set_xticks([10, 50, 100]); a.set_xticklabels(["10", "50", "100"]); a.set_xlim(7, 140)
                 a.minorticks_off()
-            else:
+            else:   # event-level trivial baselines (compute_event_baselines.py)
+                for m in ("zmax", "rand_all"):
+                    r = next(r for r in EVB if r["split"] == s and r["model"] == m)
+                    lab, col, ls, mk = METHODS[m]
+                    a.plot(ks, [float(r[k]) / 100 for k in keys], color=col, ls=ls, lw=2.4)
                 a.set_xticks(ks); a.set_xlim(0, 11)
             for m in MODELS[::-1]:
                 lab, col, mk = mstyle(m)

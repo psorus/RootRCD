@@ -8,7 +8,7 @@ AD, AD_LABEL = ad_metric(list(LOO) + list(OTHER))
 print("anomaly metric:", AD_LABEL)
 
 PANELS = [(AD, f"{AD_LABEL}\n(synthetic)"), ("ch1", "channel hit@1\n(synthetic)"),
-          ("real_vus", "VUS-PR\n(real world)"), ("real_ch1", "channel hit@1\n(real world)")]
+          ("real_vus", "VUS-PR\n(TSB-AD)"), ("real_ch1", "channel hit@1\n(external)")]
 
 
 def value(model, met):
@@ -70,7 +70,7 @@ def fig_delta(models, name, height=6.6):
 fig_abs(OTHER, "abl_other_bars")
 fig_delta(OTHER, "abl_other_bars_delta")
 ALL = {**{k: v for k, v in LOO.items() if k != CONTROL}, **OTHER}
-fig_delta(ALL, "abl_all_bars_delta", height=9.0)
+# fig_delta(ALL, "abl_all_bars_delta", height=9.0)   # LOO models have no external-benchmark RCA runs
 
 # column-width variant: delta, 2 x 2
 def fig_delta_col(models, name):
