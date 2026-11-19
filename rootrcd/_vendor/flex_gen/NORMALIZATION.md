@@ -2,7 +2,7 @@
 
 A single time-series tensor travels through several normalization steps before the model produces logits. This document walks each step in execution order, with file:line references, defaults, and the reason each step exists.
 
-For a related architectural overview see [`GUIDE.md`](GUIDE.md) and [`TRANSFORMER_EXPLAINED.md`](TRANSFORMER_EXPLAINED.md). For the broader pipeline see [`CLAUDE.md`](../CLAUDE.md).
+For a related architectural overview see [`GUIDE.md`](GUIDE.md) and [`TRANSFORMER_EXPLAINED.md`](TRANSFORMER_EXPLAINED.md).
 
 ## TL;DR
 
@@ -168,7 +168,7 @@ Run 1 (2026-05-06) trained with anomalies covering 40–100 % of the 128-tick tr
 - The std was massively inflated (the anomaly's magnitude *was* the std).
 - After z-score, the anomaly was reduced to a small bump on baseline — and the rest of the window was z-scored against a wildly biased reference.
 
-The result: the model could only learn "is this whole window weird?", because the per-tick differences after z-score were no longer meaningful. The May 7 commit `fe2adb0` (see [`CHANGELOG.md`](CHANGELOG.md)) fixed the anomaly length to 13–32 ticks of `win_size`, restoring the "anomaly is a tiny fraction of the z-scored window" assumption that step 3 relies on.
+The result: the model could only learn "is this whole window weird?", because the per-tick differences after z-score were no longer meaningful. The May 7 commit `fe2adb0` fixed the anomaly length to 13–32 ticks of `win_size`, restoring the "anomaly is a tiny fraction of the z-scored window" assumption that step 3 relies on.
 
 ## What is **not** normalized
 

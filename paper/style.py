@@ -3,15 +3,16 @@
 Single-column figures: width 10 in, font 22  -> ~7.5 pt when scaled to \\columnwidth (3.3 in).
 Full-width figures (figure*): width 20 in, font 22 -> ~7.7 pt at \\textwidth (7 in).
 """
+import os
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent
-SRC = Path("/home/simon/p/anvil/tfmp/paper_plots")   # original location (sshfs); TFM / AIDAN are read from there
-TFM = SRC.parent / "tfm"
-AIDAN = SRC.parent / "aidan-rca-eval-20261113"
+SRC = Path(os.environ.get("ROOTRCD_RAW", ROOT / "raw"))   # raw research results (not shipped); TFM / EVAL are read from there
+TFM = SRC / "tfm"
+EVAL = SRC / "rca-eval"
 FIGS = ROOT / "figs"
 
 COL_W, FULL_W = 10.0, 20.0

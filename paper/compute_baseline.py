@@ -7,11 +7,11 @@ and padding are identical to results/rca20/*/<dataset>_curves.npz.
 """
 import sys
 import numpy as np
-from style import TFM, AIDAN, ROOT
+from style import TFM, EVAL, ROOT
 
 sys.path.insert(0, str(TFM))
 import rca_eval20 as R
-R.SRC, R.INP = AIDAN / "source/train19-core-0303e285218a", AIDAN / "inputs"
+R.SRC, R.INP = EVAL / "source/train19-core-0303e285218a", EVAL / "inputs"
 
 for ds in sys.argv[1:] or R.DATASETS:
     rows = {}

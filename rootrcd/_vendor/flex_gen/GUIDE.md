@@ -65,7 +65,7 @@ x_i(t) = base_i(t)              [root nodes — exogenous supply]
 x_i(t) = f_i(Parents)           [non-root nodes — pure accumulator]
 ```
 
-This matches the `aidan_cd_conservation_flow.ipynb` design, where only root nodes inject external supply into the system.
+This matches the the original conservation-flow notebook design, where only root nodes inject external supply into the system.
 
 The three axes of flex_gen correspond directly to the three degrees of freedom in this equation:
 
@@ -587,17 +587,17 @@ conda run -n synthetic_data python <script>
 
 ### From the project root
 
-The project root is `/Users/aidanchen/projects/data_synthetic_generation/`. flex_gen is a local package — it needs to be on the Python path:
+The project root is `the folder containing `flex_gen/``. flex_gen is a local package — it needs to be on the Python path:
 
 ```bash
-cd /Users/aidanchen/projects/data_synthetic_generation
+cd <project root>
 conda run -n synthetic_data python -c "from flex_gen import FlexibleGenerator; ..."
 ```
 
 Or in a script, add to sys.path:
 ```python
 import sys
-sys.path.insert(0, '/Users/aidanchen/projects/data_synthetic_generation')
+sys.path.insert(0, '<project root>')
 from flex_gen import FlexibleGenerator
 ```
 
@@ -616,7 +616,7 @@ print(ds.config['dag_family']) # e.g. 'layered'
 ### Run the test suite
 
 ```bash
-cd /Users/aidanchen/projects/data_synthetic_generation
+cd <project root>
 conda run -n synthetic_data python -m pytest flex_gen/tests/ -v
 # 62 tests, ~23 seconds
 ```
@@ -727,7 +727,7 @@ The default equation `x_i = base_i + f_i(Parents)` means non-root nodes have bot
 
 **Implication:** Causal discovery is harder. You can't identify roots just by looking for "clean" signals — every node has its own base signature.
 
-Setting `root_only_base=True` switches to the conservation-flow model: only root nodes carry exogenous supply, and non-root nodes are pure accumulators. This matches `aidan_cd_conservation_flow.ipynb` exactly and is the right choice whenever the system being modelled obeys a strict conservation law (supply chains, fluid networks).
+Setting `root_only_base=True` switches to the conservation-flow model: only root nodes carry exogenous supply, and non-root nodes are pure accumulators. This matches the original conservation-flow notebook exactly and is the right choice whenever the system being modelled obeys a strict conservation law (supply chains, fluid networks).
 
 ### 2. Three axes are fully orthogonal
 

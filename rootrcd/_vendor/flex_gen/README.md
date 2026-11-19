@@ -8,7 +8,7 @@ This package is the working surface of the `data_synthetic_generation` repo. `ca
 
 ```bash
 # 1) Run the test suite (≈35s, 157 tests, validates DAG/base/structural/anomaly/severity invariants + RNG isolation)
-/Users/aidanchen/projects/sqf_strategy/CMCStudentQuantitativeFund/ENTER/envs/synthetic_data/bin/python -m pytest flex_gen/tests/ -q
+python -m pytest flex_gen/tests/ -q
 
 # 2) Generate a small anomaly dataset
 python -c "
@@ -166,20 +166,18 @@ Reference material — keep open in another tab while working in the relevant ar
 |---|---|
 | `LIMITATIONS.md` | "Is this a bug or is it supposed to do that?" — known incompatibilities, soft limitations, empirical ceilings, reproducibility caveats. Check here *before* assuming something is broken. |
 | `NORMALIZATION.md` | Debugging where data scales come from, why an anomaly looks washed out after `_finalize`, or anything involving the per-node z-score / `gen_context_factor`. |
-| `CHANGELOG.md` | "Why was this designed this way?" — the publication-grade record of every meaningful change. Recent milestones TOC at the top. |
 | `DATASET_GENERATION_SETTINGS.md` | Looking up the default / valid range for any `GeneratorConfig` field or anomaly-kind parameter. |
 | `notebooks/USAGE.md` | Want to use the maintained notebooks (`recipe_gallery`, `moirai_embedding_pipeline`, `test_*_transformer`) to explore generator outputs visually. |
 
 ### 🔴 Required before changing code
 
-- **Root `/CLAUDE.md`** — Conda env path, test command, and the **MANDATORY changelog discipline**: every meaningful change to architecture, training, or data synthesis must add a `CHANGELOG.md` entry per the format in `CLAUDE.md:5-37`. Read this *before* making any meaningful change.
 
 ### Historical / archived
 
 | Document | What |
 |---|---|
 | `rcsm/markdowns/TRANSFORMER_EXPLAINED.md` | Walkthrough of the original rcsm flat transformer. Useful as background before reading `flex_gen/TRANSFORMER_EXPLAINED.md`, but the flat design is superseded. |
-| `notebooks/archive/README.md` | Old exploratory notebooks (`aidan_*`) — pre-anomaly-system, may diverge from current API. |
+| `notebooks/archive/README.md` | Old exploratory notebooks  — pre-anomaly-system, may diverge from current API. |
 
 ## Current SOTA
 
@@ -217,7 +215,6 @@ Ordered by what should be answered first. All assume CPU training (~30 min per 1
 6. **Real-data transfer.** Fine-tune the synthetic-pretrained `sev_soft` model on a labelled public benchmark (Yahoo S5 / NAB / KDD CUP 2021). Compare to from-scratch on the same compute budget. If pretraining buys ≥2× sample efficiency, you have a transfer story.
 7. **`sev_soft × longer training`.** Best step on `sev_soft` was 8 250/10 000 — model may not be converged. Run with `--steps 20000`.
 
-All open TODOs from the full history are at the bottom of `CHANGELOG.md` under **Pending TODOs**.
 
 ## Running training
 
@@ -253,13 +250,13 @@ The univariate trainer (binary localisation, all kinds mixed) is `python -m flex
 The Python environment is the conda env `synthetic_data` at:
 
 ```
-/Users/aidanchen/projects/sqf_strategy/CMCStudentQuantitativeFund/ENTER/envs/synthetic_data/
+<path to the synthetic_data env>
 ```
 
 It contains `causaldynamics`, `dysts`, `torch`, `numpy`, `matplotlib`, `pytest`. Always invoke that python binary directly — the project's working-directory `python` may be a different interpreter.
 
 ```bash
-PY=/Users/aidanchen/projects/sqf_strategy/CMCStudentQuantitativeFund/ENTER/envs/synthetic_data/bin/python
+PY=python
 
 # Test suite
 $PY -m pytest flex_gen/tests/ -q

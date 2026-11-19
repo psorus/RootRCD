@@ -1,4 +1,4 @@
-"""C2: Flow / conservation structural equations — ported from aidan_cd_conservation_flow.ipynb."""
+"""C2: Flow / conservation structural equations — ported from an exploratory notebook."""
 from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np

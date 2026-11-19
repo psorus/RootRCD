@@ -27,6 +27,7 @@ scripts/
   eval_root_cause.py     CH@k / CellH@k on synthetic and real data
   eval_synthetic.py      VUS-PR on the synthetic benchmarks
   eval_anomaly_detection.py   TSB-AD-M (SMD, MSL, SMAP, PSM, SWaT)
+benchmark/               external root-cause benchmark: dataset adapters, evaluator, competitor runners (benchmark/README.md)
 paper/                   figure scripts of the paper
 ```
 

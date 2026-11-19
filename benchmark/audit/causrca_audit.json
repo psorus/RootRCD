@@ -1,0 +1,1707 @@
+{
+ "probe": {
+  "n_runs": 34,
+  "dropped": {},
+  "kept": [
+   {
+    "name": "causrca_probe_exp_1_run_1",
+    "T": 2313,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 988,
+    "end_idx": 1755,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 231.271
+   },
+   {
+    "name": "causrca_probe_exp_1_run_2",
+    "T": 2633,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1242,
+    "end_idx": 2073,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 263.285
+   },
+   {
+    "name": "causrca_probe_exp_1_run_3",
+    "T": 2004,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 866,
+    "end_idx": 1505,
+    "root_changes_in_interval": [
+     false
+    ],
+    "duration_s": 200.33
+   },
+   {
+    "name": "causrca_probe_exp_1_run_4",
+    "T": 1873,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 495,
+    "end_idx": 1302,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 187.281
+   },
+   {
+    "name": "causrca_probe_exp_1_run_5",
+    "T": 2378,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 839,
+    "end_idx": 1815,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 237.758
+   },
+   {
+    "name": "causrca_probe_exp_1_run_6",
+    "T": 2572,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1256,
+    "end_idx": 2008,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 257.133
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_1",
+    "T": 2399,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 1091,
+    "end_idx": 1835,
+    "root_changes_in_interval": [
+     false
+    ],
+    "duration_s": 239.886
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_2",
+    "T": 2164,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 1171,
+    "end_idx": 1605,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 216.388
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_3",
+    "T": 2234,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 1025,
+    "end_idx": 1659,
+    "root_changes_in_interval": [
+     false
+    ],
+    "duration_s": 223.363
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_4",
+    "T": 1912,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 879,
+    "end_idx": 1355,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 191.199
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_5",
+    "T": 2619,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 1414,
+    "end_idx": 2058,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 261.882
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_6",
+    "T": 2417,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 1041,
+    "end_idx": 1848,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 241.662
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_7",
+    "T": 1666,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 816,
+    "end_idx": 1102,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 166.516
+   },
+   {
+    "name": "causrca_probe_exp_2_3_run_8",
+    "T": 2474,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 1018,
+    "end_idx": 1902,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 247.35
+   },
+   {
+    "name": "causrca_probe_exp_4_run_1",
+    "T": 2293,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1057,
+    "end_idx": 1731,
+    "root_changes_in_interval": [
+     false
+    ],
+    "duration_s": 229.201
+   },
+   {
+    "name": "causrca_probe_exp_4_run_2",
+    "T": 2361,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1122,
+    "end_idx": 1796,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 236.023
+   },
+   {
+    "name": "causrca_probe_exp_4_run_3",
+    "T": 2481,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1062,
+    "end_idx": 1914,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 248.081
+   },
+   {
+    "name": "causrca_probe_exp_4_run_4",
+    "T": 2776,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1405,
+    "end_idx": 2205,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 277.547
+   },
+   {
+    "name": "causrca_probe_exp_4_run_5",
+    "T": 2444,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1058,
+    "end_idx": 1879,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 244.362
+   },
+   {
+    "name": "causrca_probe_exp_4_run_6",
+    "T": 2391,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1083,
+    "end_idx": 1823,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 239.074
+   },
+   {
+    "name": "causrca_probe_exp_5_run_1",
+    "T": 2440,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 1253,
+    "end_idx": 1877,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 243.991
+   },
+   {
+    "name": "causrca_probe_exp_5_run_2",
+    "T": 2039,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 819,
+    "end_idx": 1473,
+    "root_changes_in_interval": [
+     false
+    ],
+    "duration_s": 203.887
+   },
+   {
+    "name": "causrca_probe_exp_5_run_3",
+    "T": 2032,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 859,
+    "end_idx": 1465,
+    "root_changes_in_interval": [
+     false
+    ],
+    "duration_s": 203.1
+   },
+   {
+    "name": "causrca_probe_exp_5_run_4",
+    "T": 2008,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 867,
+    "end_idx": 1439,
+    "root_changes_in_interval": [
+     false
+    ],
+    "duration_s": 200.736
+   },
+   {
+    "name": "causrca_probe_exp_5_run_5",
+    "T": 2314,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 878,
+    "end_idx": 1755,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 231.398
+   },
+   {
+    "name": "causrca_probe_exp_5_run_6",
+    "T": 2143,
+    "C": 9,
+    "n_roots": 1,
+    "roots": [
+     "MPA_InitPos"
+    ],
+    "start_idx": 797,
+    "end_idx": 1577,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 214.249
+   },
+   {
+    "name": "causrca_probe_exp_6_run_1",
+    "T": 2049,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 797,
+    "end_idx": 1478,
+    "root_changes_in_interval": [
+     false,
+     false
+    ],
+    "duration_s": 204.882
+   },
+   {
+    "name": "causrca_probe_exp_6_run_2",
+    "T": 2004,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 866,
+    "end_idx": 1505,
+    "root_changes_in_interval": [
+     false,
+     false
+    ],
+    "duration_s": 200.33
+   },
+   {
+    "name": "causrca_probe_exp_6_run_3",
+    "T": 2122,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 814,
+    "end_idx": 1550,
+    "root_changes_in_interval": [
+     false,
+     false
+    ],
+    "duration_s": 212.173
+   },
+   {
+    "name": "causrca_probe_exp_7_run_1",
+    "T": 2399,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1091,
+    "end_idx": 1835,
+    "root_changes_in_interval": [
+     false,
+     false
+    ],
+    "duration_s": 239.886
+   },
+   {
+    "name": "causrca_probe_exp_7_run_2",
+    "T": 1763,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 845,
+    "end_idx": 1255,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 176.294
+   },
+   {
+    "name": "causrca_probe_exp_7_run_3",
+    "T": 1577,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 543,
+    "end_idx": 1014,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 157.681
+   },
+   {
+    "name": "causrca_probe_exp_7_run_4",
+    "T": 2457,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 1088,
+    "end_idx": 1893,
+    "root_changes_in_interval": [
+     false,
+     true
+    ],
+    "duration_s": 245.657
+   },
+   {
+    "name": "causrca_probe_exp_7_run_5",
+    "T": 1942,
+    "C": 9,
+    "n_roots": 2,
+    "roots": [
+     "MPA_InitPos",
+     "MPA_WorkPos"
+    ],
+    "start_idx": 851,
+    "end_idx": 1381,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 194.155
+   }
+  ],
+  "variables": [
+   "MP_Inactive",
+   "MPA_InitPos",
+   "MPA_toInitPos",
+   "MPA_toWorkPos",
+   "MPA_WorkPos",
+   "MPC_close",
+   "MPC_Closed",
+   "MPC_isOpen",
+   "MPC_open"
+  ],
+  "alarms_excluded": [
+   "MPA_A_701124",
+   "MPA_A_701125"
+  ]
+ },
+ "hydraulics": {
+  "n_runs": 41,
+  "dropped": {},
+  "kept": [
+   {
+    "name": "causrca_hydraulics_exp_10_run_1",
+    "T": 1688,
+    "C": 3,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80"
+    ],
+    "start_idx": 704,
+    "end_idx": 1488,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 168.78
+   },
+   {
+    "name": "causrca_hydraulics_exp_10_run_2",
+    "T": 1460,
+    "C": 3,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80"
+    ],
+    "start_idx": 696,
+    "end_idx": 1263,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 145.965
+   },
+   {
+    "name": "causrca_hydraulics_exp_10_run_3",
+    "T": 1641,
+    "C": 3,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80"
+    ],
+    "start_idx": 679,
+    "end_idx": 1446,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 164.015
+   },
+   {
+    "name": "causrca_hydraulics_exp_10_run_4",
+    "T": 1405,
+    "C": 3,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80"
+    ],
+    "start_idx": 675,
+    "end_idx": 1213,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 140.447
+   },
+   {
+    "name": "causrca_hydraulics_exp_10_run_5",
+    "T": 1507,
+    "C": 3,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80"
+    ],
+    "start_idx": 652,
+    "end_idx": 1305,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 150.637
+   },
+   {
+    "name": "causrca_hydraulics_exp_12_run_1",
+    "T": 1644,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Level_Ok"
+    ],
+    "start_idx": 825,
+    "end_idx": 1438,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 164.371
+   },
+   {
+    "name": "causrca_hydraulics_exp_12_run_2",
+    "T": 1461,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Level_Ok"
+    ],
+    "start_idx": 688,
+    "end_idx": 1264,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 146.073
+   },
+   {
+    "name": "causrca_hydraulics_exp_12_run_3",
+    "T": 1591,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Level_Ok"
+    ],
+    "start_idx": 686,
+    "end_idx": 1338,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 159.047
+   },
+   {
+    "name": "causrca_hydraulics_exp_12_run_4",
+    "T": 1695,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Level_Ok"
+    ],
+    "start_idx": 760,
+    "end_idx": 1492,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 169.496
+   },
+   {
+    "name": "causrca_hydraulics_exp_12_run_5",
+    "T": 1507,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Level_Ok"
+    ],
+    "start_idx": 685,
+    "end_idx": 1307,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 150.671
+   },
+   {
+    "name": "causrca_hydraulics_exp_13_run_1",
+    "T": 1560,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 682,
+    "end_idx": 1307,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 155.923
+   },
+   {
+    "name": "causrca_hydraulics_exp_13_run_2",
+    "T": 1572,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 762,
+    "end_idx": 1319,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 157.104
+   },
+   {
+    "name": "causrca_hydraulics_exp_13_run_3",
+    "T": 1607,
+    "C": 3,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 770,
+    "end_idx": 1418,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 160.618
+   },
+   {
+    "name": "causrca_hydraulics_exp_13_run_4",
+    "T": 1632,
+    "C": 3,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 676,
+    "end_idx": 1445,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 163.132
+   },
+   {
+    "name": "causrca_hydraulics_exp_14_run_1",
+    "T": 1813,
+    "C": 6,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 684,
+    "end_idx": 1525,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 181.239
+   },
+   {
+    "name": "causrca_hydraulics_exp_14_run_2",
+    "T": 2120,
+    "C": 6,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 789,
+    "end_idx": 1915,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 211.931
+   },
+   {
+    "name": "causrca_hydraulics_exp_14_run_3",
+    "T": 1932,
+    "C": 6,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 701,
+    "end_idx": 1660,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 193.124
+   },
+   {
+    "name": "causrca_hydraulics_exp_14_run_4",
+    "T": 1890,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 759,
+    "end_idx": 1648,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 188.948
+   },
+   {
+    "name": "causrca_hydraulics_exp_15_run_1",
+    "T": 2323,
+    "C": 7,
+    "n_roots": 3,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1100,
+    "end_idx": 2110,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 232.209
+   },
+   {
+    "name": "causrca_hydraulics_exp_15_run_2",
+    "T": 2122,
+    "C": 7,
+    "n_roots": 3,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1119,
+    "end_idx": 1911,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 212.103
+   },
+   {
+    "name": "causrca_hydraulics_exp_15_run_3",
+    "T": 2195,
+    "C": 7,
+    "n_roots": 3,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1053,
+    "end_idx": 1978,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 219.46
+   },
+   {
+    "name": "causrca_hydraulics_exp_15_run_4",
+    "T": 2372,
+    "C": 7,
+    "n_roots": 3,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1426,
+    "end_idx": 2160,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 237.114
+   },
+   {
+    "name": "causrca_hydraulics_exp_15_run_5",
+    "T": 2307,
+    "C": 7,
+    "n_roots": 3,
+    "roots": [
+     "Hyd_Temp_lt_70",
+     "Hyd_Temp_lt_80",
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1074,
+    "end_idx": 2043,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 230.696
+   },
+   {
+    "name": "causrca_hydraulics_exp_18_run_1",
+    "T": 1497,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 775,
+    "end_idx": 1301,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 149.654
+   },
+   {
+    "name": "causrca_hydraulics_exp_18_run_2",
+    "T": 1952,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 1171,
+    "end_idx": 1750,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 195.1
+   },
+   {
+    "name": "causrca_hydraulics_exp_18_run_3",
+    "T": 1592,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 788,
+    "end_idx": 1404,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 159.141
+   },
+   {
+    "name": "causrca_hydraulics_exp_18_run_4",
+    "T": 2097,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 1159,
+    "end_idx": 1904,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 209.628
+   },
+   {
+    "name": "causrca_hydraulics_exp_18_run_5",
+    "T": 1816,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Level_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 823,
+    "end_idx": 1612,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 181.527
+   },
+   {
+    "name": "causrca_hydraulics_exp_20_run_1",
+    "T": 1550,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Filter_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 807,
+    "end_idx": 1358,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 154.952
+   },
+   {
+    "name": "causrca_hydraulics_exp_20_run_2",
+    "T": 1820,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Filter_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 1073,
+    "end_idx": 1636,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 181.964
+   },
+   {
+    "name": "causrca_hydraulics_exp_20_run_3",
+    "T": 2264,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "Hyd_Filter_Ok",
+     "Hyd_Pump_Ok"
+    ],
+    "start_idx": 1441,
+    "end_idx": 2019,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 226.357
+   },
+   {
+    "name": "causrca_hydraulics_exp_8_run_1",
+    "T": 2543,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1267,
+    "end_idx": 2332,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 254.203
+   },
+   {
+    "name": "causrca_hydraulics_exp_8_run_2",
+    "T": 1906,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 808,
+    "end_idx": 1674,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 190.59
+   },
+   {
+    "name": "causrca_hydraulics_exp_8_run_3",
+    "T": 2354,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1081,
+    "end_idx": 2147,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 235.333
+   },
+   {
+    "name": "causrca_hydraulics_exp_8_run_4",
+    "T": 2703,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1454,
+    "end_idx": 2501,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 270.257
+   },
+   {
+    "name": "causrca_hydraulics_exp_8_run_5",
+    "T": 2428,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1095,
+    "end_idx": 2214,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 242.748
+   },
+   {
+    "name": "causrca_hydraulics_exp_9_run_1",
+    "T": 1906,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1281,
+    "end_idx": 1707,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 190.549
+   },
+   {
+    "name": "causrca_hydraulics_exp_9_run_2",
+    "T": 2105,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1429,
+    "end_idx": 1905,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 210.446
+   },
+   {
+    "name": "causrca_hydraulics_exp_9_run_3",
+    "T": 2067,
+    "C": 4,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1069,
+    "end_idx": 1814,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 206.629
+   },
+   {
+    "name": "causrca_hydraulics_exp_9_run_4",
+    "T": 2002,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1138,
+    "end_idx": 1808,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 200.115
+   },
+   {
+    "name": "causrca_hydraulics_exp_9_run_5",
+    "T": 2016,
+    "C": 5,
+    "n_roots": 1,
+    "roots": [
+     "Hyd_Pressure"
+    ],
+    "start_idx": 1084,
+    "end_idx": 1820,
+    "root_changes_in_interval": [
+     true
+    ],
+    "duration_s": 201.517
+   }
+  ],
+  "variables": [
+   "Hyd_IsEnabled",
+   "Hyd_Pressure",
+   "Hyd_Valve_P_Up",
+   "Hyd_Filter_Ok",
+   "Hyd_Level_Ok",
+   "Hyd_Pump_isOff",
+   "Hyd_Pump_Ok",
+   "Hyd_Pump_On",
+   "Hyd_Temp_lt_70",
+   "Hyd_Temp_lt_80"
+  ],
+  "alarms_excluded": [
+   "Hyd_A_700202",
+   "Hyd_A_700207",
+   "Hyd_A_700205",
+   "Hyd_A_700206",
+   "Hyd_A_700208",
+   "Hyd_A_700203",
+   "Hyd_A_700204"
+  ]
+ },
+ "coolant": {
+  "n_runs": 25,
+  "dropped": {},
+  "kept": [
+   {
+    "name": "causrca_coolant_exp_22_run_1",
+    "T": 3165,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "HP_Pump_Ok",
+     "LT_Level_Ok"
+    ],
+    "start_idx": 1070,
+    "end_idx": 2054,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 316.404
+   },
+   {
+    "name": "causrca_coolant_exp_22_run_2",
+    "T": 3124,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "HP_Pump_Ok",
+     "LT_Level_Ok"
+    ],
+    "start_idx": 1034,
+    "end_idx": 1955,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 312.353
+   },
+   {
+    "name": "causrca_coolant_exp_22_run_3",
+    "T": 3322,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "HP_Pump_Ok",
+     "LT_Level_Ok"
+    ],
+    "start_idx": 1116,
+    "end_idx": 2216,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 332.11
+   },
+   {
+    "name": "causrca_coolant_exp_22_run_4",
+    "T": 3276,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "HP_Pump_Ok",
+     "LT_Level_Ok"
+    ],
+    "start_idx": 1079,
+    "end_idx": 2099,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 327.549
+   },
+   {
+    "name": "causrca_coolant_exp_22_run_5",
+    "T": 3395,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "HP_Pump_Ok",
+     "LT_Level_Ok"
+    ],
+    "start_idx": 1027,
+    "end_idx": 2241,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 339.443
+   },
+   {
+    "name": "causrca_coolant_exp_22_run_6",
+    "T": 3641,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "HP_Pump_Ok",
+     "LT_Level_Ok"
+    ],
+    "start_idx": 1416,
+    "end_idx": 2513,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 364.063
+   },
+   {
+    "name": "causrca_coolant_exp_27_run_1",
+    "T": 2665,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "CLT_Level_lt_Min",
+     "HP_Pump_Ok"
+    ],
+    "start_idx": 1359,
+    "end_idx": 2071,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 266.496
+   },
+   {
+    "name": "causrca_coolant_exp_27_run_2",
+    "T": 2162,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "CLT_Level_lt_Min",
+     "HP_Pump_Ok"
+    ],
+    "start_idx": 1023,
+    "end_idx": 1550,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 216.17
+   },
+   {
+    "name": "causrca_coolant_exp_27_run_3",
+    "T": 2683,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "CLT_Level_lt_Min",
+     "HP_Pump_Ok"
+    ],
+    "start_idx": 1391,
+    "end_idx": 2063,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 268.22
+   },
+   {
+    "name": "causrca_coolant_exp_27_run_4",
+    "T": 2024,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "CLT_Level_lt_Min",
+     "HP_Pump_Ok"
+    ],
+    "start_idx": 1010,
+    "end_idx": 1435,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 202.381
+   },
+   {
+    "name": "causrca_coolant_exp_27_run_5",
+    "T": 2702,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "CLT_Level_lt_Min",
+     "HP_Pump_Ok"
+    ],
+    "start_idx": 1383,
+    "end_idx": 2083,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 270.144
+   },
+   {
+    "name": "causrca_coolant_exp_27_run_6",
+    "T": 2237,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "CLT_Level_lt_Min",
+     "HP_Pump_Ok"
+    ],
+    "start_idx": 1023,
+    "end_idx": 1629,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 223.696
+   },
+   {
+    "name": "causrca_coolant_exp_27_run_7",
+    "T": 2644,
+    "C": 4,
+    "n_roots": 2,
+    "roots": [
+     "CLT_Level_lt_Min",
+     "HP_Pump_Ok"
+    ],
+    "start_idx": 1404,
+    "end_idx": 2060,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 264.325
+   },
+   {
+    "name": "causrca_coolant_exp_28_run_1",
+    "T": 2319,
+    "C": 5,
+    "n_roots": 3,
+    "roots": [
+     "CLF_Filter_Ok",
+     "F_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 664,
+    "end_idx": 1644,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 231.829
+   },
+   {
+    "name": "causrca_coolant_exp_28_run_2",
+    "T": 2182,
+    "C": 5,
+    "n_roots": 3,
+    "roots": [
+     "CLF_Filter_Ok",
+     "F_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 681,
+    "end_idx": 1514,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 218.162
+   },
+   {
+    "name": "causrca_coolant_exp_28_run_3",
+    "T": 2660,
+    "C": 5,
+    "n_roots": 3,
+    "roots": [
+     "CLF_Filter_Ok",
+     "F_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 663,
+    "end_idx": 1965,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 265.942
+   },
+   {
+    "name": "causrca_coolant_exp_28_run_4",
+    "T": 2399,
+    "C": 5,
+    "n_roots": 3,
+    "roots": [
+     "CLF_Filter_Ok",
+     "F_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 655,
+    "end_idx": 1745,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 239.804
+   },
+   {
+    "name": "causrca_coolant_exp_28_run_5",
+    "T": 2555,
+    "C": 5,
+    "n_roots": 3,
+    "roots": [
+     "CLF_Filter_Ok",
+     "F_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 749,
+    "end_idx": 1851,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 255.436
+   },
+   {
+    "name": "causrca_coolant_exp_28_run_6",
+    "T": 2218,
+    "C": 5,
+    "n_roots": 3,
+    "roots": [
+     "CLF_Filter_Ok",
+     "F_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 677,
+    "end_idx": 1543,
+    "root_changes_in_interval": [
+     true,
+     true,
+     true
+    ],
+    "duration_s": 221.745
+   },
+   {
+    "name": "causrca_coolant_exp_35_run_1",
+    "T": 2773,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "CLF_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 1026,
+    "end_idx": 2090,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 277.274
+   },
+   {
+    "name": "causrca_coolant_exp_35_run_2",
+    "T": 3078,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "CLF_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 1438,
+    "end_idx": 2393,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 307.705
+   },
+   {
+    "name": "causrca_coolant_exp_35_run_3",
+    "T": 2733,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "CLF_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 1022,
+    "end_idx": 2050,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 273.228
+   },
+   {
+    "name": "causrca_coolant_exp_35_run_4",
+    "T": 3361,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "CLF_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 1392,
+    "end_idx": 2671,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 336.046
+   },
+   {
+    "name": "causrca_coolant_exp_35_run_5",
+    "T": 2788,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "CLF_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 1048,
+    "end_idx": 2109,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 278.762
+   },
+   {
+    "name": "causrca_coolant_exp_35_run_6",
+    "T": 2826,
+    "C": 5,
+    "n_roots": 2,
+    "roots": [
+     "CLF_Filter_Ok",
+     "LP_Pump_Ok"
+    ],
+    "start_idx": 1072,
+    "end_idx": 2191,
+    "root_changes_in_interval": [
+     true,
+     true
+    ],
+    "duration_s": 282.527
+   }
+  ],
+  "variables": [
+   "CLF_Filter_Ok",
+   "F_Filter_Ok",
+   "HP_Pump_isOff",
+   "HP_Pump_Ok",
+   "LT_Level_Ok",
+   "LT_Pump_Ok",
+   "LP_Pump_Ok",
+   "LP_Pump_On",
+   "CLT_Level_lt_Min"
+  ],
+  "alarms_excluded": [
+   "CLF_A_700307",
+   "F_A_700313",
+   "HP_A_700304",
+   "LT_A_700317",
+   "LP_A_700301",
+   "CLT_A_700310"
+  ]
+ }
+}

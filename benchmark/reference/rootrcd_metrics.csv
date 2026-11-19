@@ -1,0 +1,313 @@
+dataset,family,model,metric,value,n,provenance
+causrca_probe,causRCA (HIL industrial),rootrcd,CH@1,0.23529411764705882,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd,CH@3,0.5294117647058824,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd,CH@5,0.6470588235294118,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd,CellH@1,0.11764705882352941,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd,CellH@10,0.20588235294117646,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd,CellH@100,0.23529411764705882,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd_anom,CH@1,0.23529411764705882,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd_anom,CH@3,0.5,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd_anom,CH@5,0.5588235294117647,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd_anom,CellH@1,0.058823529411764705,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd_anom,CellH@10,0.08823529411764706,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd_anom,CellH@100,0.17647058823529413,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),dev,CH@1,0.17647058823529413,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),dev,CH@3,0.4117647058823529,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),dev,CH@5,0.7058823529411765,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),dev,CellH@1,0.03923186579572891,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),dev,CellH@10,0.14487989598608275,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),dev,CellH@100,0.17647052972908617,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rand_all,CH@1,0.13725490196078435,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rand_all,CH@3,0.3921568627450981,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rand_all,CH@5,0.6209150326797385,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rand_all,CellH@1,0.04219080643485109,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rand_all,CellH@10,0.3426893764034614,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rand_all,CellH@100,0.9709195998313902,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rootrcd,root-cell AP,0.12023572019160872,34,derived-from-injection
+causrca_probe,causRCA (HIL industrial),rand_all,root-cell AP,0.042190806434851104,34,positive rate
+causrca_hydraulics,causRCA (HIL industrial),rootrcd,CH@1,0.4146341463414634,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd,CH@3,0.8536585365853658,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd,CH@5,1.0,23,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd,CellH@1,0.3902439024390244,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd,CellH@10,0.4634146341463415,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd,CellH@100,0.7073170731707317,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd_anom,CH@1,0.23170731707317074,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd_anom,CH@3,0.7073170731707317,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd_anom,CH@5,1.0,23,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd_anom,CellH@1,0.21951219512195122,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd_anom,CellH@10,0.3298068237092627,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd_anom,CellH@100,0.6829268292682927,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),dev,CH@1,0.21951219512195122,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),dev,CH@3,1.0,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),dev,CH@5,1.0,23,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),dev,CellH@1,0.21753167576185872,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),dev,CellH@10,0.2682926829268293,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),dev,CellH@100,0.7560975609756098,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rand_all,CH@1,0.36080139372822295,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rand_all,CH@3,0.8214285714285715,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rand_all,CH@5,1.0,23,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rand_all,CellH@1,0.1432455460535318,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rand_all,CellH@10,0.7374638176784494,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rand_all,CellH@100,0.9996292441467516,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rootrcd,root-cell AP,0.32485884425841927,41,derived-from-injection
+causrca_hydraulics,causRCA (HIL industrial),rand_all,root-cell AP,0.1432455460535318,41,positive rate
+causrca_coolant,causRCA (HIL industrial),rootrcd,CH@1,0.72,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd,CH@3,0.96,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd,CH@5,1.0,18,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd,CellH@1,0.72,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd,CellH@10,0.76,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd,CellH@100,0.8,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd_anom,CH@1,0.52,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd_anom,CH@3,1.0,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd_anom,CH@5,1.0,18,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd_anom,CellH@1,0.5173333333333333,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd_anom,CellH@10,0.7466666666666667,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd_anom,CellH@100,0.84,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),dev,CH@1,0.0,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),dev,CH@3,0.9,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),dev,CH@5,1.0,18,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),dev,CellH@1,0.0,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),dev,CellH@10,0.0,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),dev,CellH@100,0.56,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rand_all,CH@1,0.47600000000000003,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rand_all,CH@3,0.9519999999999998,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rand_all,CH@5,1.0,18,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rand_all,CellH@1,0.16299592601267693,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rand_all,CellH@10,0.8032670322936865,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rand_all,CellH@100,0.9999986996503624,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rootrcd,root-cell AP,0.48051919550322225,25,derived-from-injection
+causrca_coolant,causRCA (HIL industrial),rand_all,root-cell AP,0.16299592601267693,25,positive rate
+aerca_linear_ad1,AERCA (synthetic),rootrcd,CH@1,0.945,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd,CH@3,0.995,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd,CH@5,nan,0,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd,CellH@1,0.775,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd,CellH@10,0.94,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd,CellH@100,0.995,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd_anom,CH@1,0.985,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd_anom,CH@3,1.0,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd_anom,CH@5,nan,0,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd_anom,CellH@1,0.94,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd_anom,CellH@10,0.99,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd_anom,CellH@100,0.995,200,native
+aerca_linear_ad1,AERCA (synthetic),dev,CH@1,0.97,200,native
+aerca_linear_ad1,AERCA (synthetic),dev,CH@3,1.0,200,native
+aerca_linear_ad1,AERCA (synthetic),dev,CH@5,nan,0,native
+aerca_linear_ad1,AERCA (synthetic),dev,CellH@1,0.965,200,native
+aerca_linear_ad1,AERCA (synthetic),dev,CellH@10,1.0,200,native
+aerca_linear_ad1,AERCA (synthetic),dev,CellH@100,1.0,200,native
+aerca_linear_ad1,AERCA (synthetic),rand_all,CH@1,0.62375,200,native
+aerca_linear_ad1,AERCA (synthetic),rand_all,CH@3,0.93625,200,native
+aerca_linear_ad1,AERCA (synthetic),rand_all,CH@5,nan,0,native
+aerca_linear_ad1,AERCA (synthetic),rand_all,CellH@1,0.001247499999999972,200,native
+aerca_linear_ad1,AERCA (synthetic),rand_all,CellH@10,0.01241917032018149,200,native
+aerca_linear_ad1,AERCA (synthetic),rand_all,CellH@100,0.11874452465307472,200,native
+aerca_linear_ad1,AERCA (synthetic),rootrcd,root-cell AP,0.47963811399892536,200,native
+aerca_linear_ad1,AERCA (synthetic),rand_all,root-cell AP,0.0012475,200,positive rate
+aerca_linear_ad10,AERCA (synthetic),rootrcd,CH@1,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd,CH@3,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd,CH@5,nan,0,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd,CellH@1,0.91,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd,CellH@10,0.99,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd,CellH@100,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd_anom,CH@1,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd_anom,CH@3,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd_anom,CH@5,nan,0,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd_anom,CellH@1,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd_anom,CellH@10,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd_anom,CellH@100,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),dev,CH@1,0.95,200,native
+aerca_linear_ad10,AERCA (synthetic),dev,CH@3,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),dev,CH@5,nan,0,native
+aerca_linear_ad10,AERCA (synthetic),dev,CellH@1,0.95,200,native
+aerca_linear_ad10,AERCA (synthetic),dev,CellH@10,0.995,200,native
+aerca_linear_ad10,AERCA (synthetic),dev,CellH@100,1.0,200,native
+aerca_linear_ad10,AERCA (synthetic),rand_all,CH@1,0.5975,200,native
+aerca_linear_ad10,AERCA (synthetic),rand_all,CH@3,0.93,200,native
+aerca_linear_ad10,AERCA (synthetic),rand_all,CH@5,nan,0,native
+aerca_linear_ad10,AERCA (synthetic),rand_all,CellH@1,0.011950000000000011,200,native
+aerca_linear_ad10,AERCA (synthetic),rand_all,CellH@10,0.1122786377998386,200,native
+aerca_linear_ad10,AERCA (synthetic),rand_all,CellH@100,0.6606308784240192,200,native
+aerca_linear_ad10,AERCA (synthetic),rootrcd,root-cell AP,0.6294000642326383,200,native
+aerca_linear_ad10,AERCA (synthetic),rand_all,root-cell AP,0.011950000000000002,200,positive rate
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd,CH@1,0.945,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd,CH@3,0.985,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd,CH@5,0.99,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd,CellH@1,0.925,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd,CellH@10,0.945,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd,CellH@100,0.97,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd_anom,CH@1,0.975,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd_anom,CH@3,0.985,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd_anom,CH@5,0.995,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd_anom,CellH@1,0.97,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd_anom,CellH@10,0.97,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd_anom,CellH@100,0.97,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),dev,CH@1,0.975,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),dev,CH@3,0.98,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),dev,CH@5,0.995,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),dev,CellH@1,0.965,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),dev,CellH@10,0.985,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),dev,CellH@100,0.995,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rand_all,CH@1,0.5891666666666666,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rand_all,CH@3,0.8740000000000001,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rand_all,CH@5,0.9708333333333334,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rand_all,CellH@1,0.0011783333333333361,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rand_all,CellH@10,0.011723773630388462,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rand_all,CellH@100,0.11147618896528694,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rootrcd,root-cell AP,0.37052347330623275,200,native
+aerca_nonlinear_ad1,AERCA (synthetic),rand_all,root-cell AP,0.0011783333333333335,200,positive rate
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd,CH@1,0.89,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd,CH@3,0.985,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd,CH@5,0.99,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd,CellH@1,0.67,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd,CellH@10,0.925,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd,CellH@100,0.965,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd_anom,CH@1,0.76,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd_anom,CH@3,0.975,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd_anom,CH@5,0.985,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd_anom,CellH@1,0.505,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd_anom,CellH@10,0.945,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd_anom,CellH@100,0.975,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),dev,CH@1,0.6,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),dev,CH@3,0.865,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),dev,CH@5,0.915,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),dev,CellH@1,0.27,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),dev,CellH@10,0.81,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),dev,CellH@100,0.945,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rand_all,CH@1,0.27175,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rand_all,CH@3,0.5894342105263158,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rand_all,CH@5,0.7492073013415893,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rand_all,CellH@1,0.0001358750000000125,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rand_all,CellH@10,0.0013578463979279066,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rand_all,CellH@100,0.013488545319124174,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rootrcd,root-cell AP,0.26153320009968356,200,native
+aerca_lorenz96_ad1,AERCA (synthetic),rand_all,root-cell AP,0.000135875,200,positive rate
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd,CH@1,0.915,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd,CH@3,1.0,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd,CH@5,1.0,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd,CellH@1,0.87,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd,CellH@10,0.98,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd,CellH@100,1.0,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd_anom,CH@1,0.6125,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd_anom,CH@3,0.885,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd_anom,CH@5,0.98,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd_anom,CellH@1,0.55625,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd_anom,CellH@10,0.985,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd_anom,CellH@100,1.0,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),dev,CH@1,0.78,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),dev,CH@3,0.98,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),dev,CH@5,0.995,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),dev,CellH@1,0.74,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),dev,CellH@10,0.995,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),dev,CellH@100,0.995,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rand_all,CH@1,0.27175,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rand_all,CH@3,0.5894342105263158,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rand_all,CH@5,0.7492073013415893,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rand_all,CellH@1,0.001358749999999982,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rand_all,CellH@10,0.013483872617243948,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rand_all,CellH@100,0.12509636721408376,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rootrcd,root-cell AP,0.4611823789388135,200,native
+aerca_lorenz96_ad10,AERCA (synthetic),rand_all,root-cell AP,0.00135875,200,positive rate
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd,CH@1,0.99,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd,CH@3,1.0,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd,CH@5,1.0,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd,CellH@1,0.085,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd,CellH@10,0.49,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd,CellH@100,0.94,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd_anom,CH@1,1.0,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd_anom,CH@3,1.0,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd_anom,CH@5,1.0,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd_anom,CellH@1,0.375,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd_anom,CellH@10,0.89,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd_anom,CellH@100,1.0,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),dev,CH@1,0.34,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),dev,CH@3,0.7,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),dev,CH@5,0.84,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),dev,CellH@1,0.14,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),dev,CellH@10,0.42,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),dev,CellH@100,0.945,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rand_all,CH@1,0.09837499999999996,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rand_all,CH@3,0.27199645748987855,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rand_all,CH@5,0.41791984291984285,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rand_all,CellH@1,5.044871794872619e-05,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rand_all,CellH@10,0.0005043963572183091,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rand_all,CellH@100,0.005034890371791401,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rootrcd,root-cell AP,0.08389833070127381,200,native
+aerca_lotka_volterra_ad1,AERCA (synthetic),rand_all,root-cell AP,5.044871794871795e-05,200,positive rate
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd,CH@1,0.93,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd,CH@3,1.0,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd,CH@5,1.0,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd,CellH@1,0.655,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd,CellH@10,0.79,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd,CellH@100,0.995,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd_anom,CH@1,0.905,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd_anom,CH@3,0.93,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd_anom,CH@5,0.955,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd_anom,CellH@1,0.905,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd_anom,CellH@10,0.95,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd_anom,CellH@100,0.985,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),dev,CH@1,0.625,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),dev,CH@3,0.815,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),dev,CH@5,0.975,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),dev,CellH@1,0.625,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),dev,CellH@10,0.72,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),dev,CellH@100,1.0,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rand_all,CH@1,0.09837499999999996,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rand_all,CH@3,0.27199645748987855,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rand_all,CH@5,0.41791984291984285,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rand_all,CellH@1,0.0005010256410256625,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rand_all,CellH@10,0.004998677800293355,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rand_all,CellH@100,0.04884872174463066,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rootrcd,root-cell AP,0.45152417202699524,200,native
+aerca_lotka_volterra_ad10,AERCA (synthetic),rand_all,root-cell AP,0.000501025641025641,200,positive rate
+swat_a1,SWaT.A1 (CPS attacks),rootrcd,CH@1,0.07142857142857142,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd,CH@3,0.21428571428571427,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd,CH@5,0.5,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd,CellH@1,0.07142857142857142,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd,CellH@10,0.07142857142857142,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd,CellH@100,0.35714285714285715,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd_anom,CH@1,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd_anom,CH@3,0.07142857142857142,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd_anom,CH@5,0.14285714285714285,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd_anom,CellH@1,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd_anom,CellH@10,0.07142857142857142,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd_anom,CellH@100,0.07142857142857142,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),dev,CH@1,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),dev,CH@3,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),dev,CH@5,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),dev,CellH@1,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),dev,CellH@10,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),dev,CellH@100,0.0,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rand_all,CH@1,0.026610644257703115,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rand_all,CH@3,0.07850111473160704,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rand_all,CH@5,0.1287071971645802,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rand_all,CellH@1,0.003572924130837929,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rand_all,CellH@10,0.03496901170532325,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rand_all,CellH@100,0.2861158793107167,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rootrcd,root-cell AP,0.1800226017781666,14,derived-from-injection
+swat_a1,SWaT.A1 (CPS attacks),rand_all,root-cell AP,0.003572924130837939,14,positive rate
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd,CH@1,0.577,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd,CH@3,0.749,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd,CH@5,0.821,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd,CellH@1,0.368,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd,CellH@10,0.43,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd,CellH@100,0.789,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd_anom,CH@1,0.595,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd_anom,CH@3,0.752,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd_anom,CH@5,0.815,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd_anom,CellH@1,0.366,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd_anom,CellH@10,0.421,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd_anom,CellH@100,0.703,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),dev,CH@1,0.278,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),dev,CH@3,0.505,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),dev,CH@5,0.612,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),dev,CellH@1,0.152,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),dev,CellH@10,0.297,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),dev,CellH@100,0.602,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rand_all,CH@1,0.07911274671472411,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rand_all,CH@3,0.22682409073927415,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rand_all,CH@5,0.3605165688906265,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rand_all,CellH@1,0.038210477949616066,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rand_all,CellH@10,0.29489708084107025,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rand_all,CellH@100,0.8605916789390339,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rootrcd,root-cell AP,0.37337016014142754,1000,derived-from-injection
+dotime_wide,DoTime-Wide (synthetic SCM),rand_all,root-cell AP,0.038210477949616066,1000,positive rate

@@ -1,0 +1,54 @@
+Root-cause localization of rootrcd (w5000, per-window norm) on external datasets
+
+dataset                         n      C  roots | rootrcd CH@1 rootrcd CH@3     dev CH@1     dev CH@3 rand_al CH@1 rand_al CH@3 | rrcd Cell@10 rand Cell@10 | rootAP rrcd rootAP base
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+causrca_probe                  34      9   1.24 |        0.235        0.529        0.176        0.412        0.137        0.392 |       0.206        0.343 |      0.120      0.0422
+causrca_hydraulics             41    3-7   1.66 |        0.415        0.854        0.220        1.000        0.361        0.821 |       0.463        0.737 |      0.325      0.1432
+causrca_coolant                25    4-5   2.24 |        0.720        0.960        0.000        0.900        0.476        0.952 |       0.760        0.803 |      0.481      0.1630
+aerca_linear_ad1              200      4   2.50 |        0.945        0.995        0.970        1.000        0.624        0.936 |       0.940        0.012 |      0.480      0.0012
+aerca_linear_ad10             200      4   2.39 |        1.000        1.000        0.950        1.000        0.598        0.930 |       0.990        0.112 |      0.629      0.0120
+aerca_nonlinear_ad1           200      6   3.54 |        0.945        0.985        0.975        0.980        0.589        0.874 |       0.945        0.012 |      0.371      0.0012
+aerca_lorenz96_ad1            200     20   5.43 |        0.890        0.985        0.600        0.865        0.272        0.589 |       0.925        0.001 |      0.262      0.0001
+aerca_lorenz96_ad10           200     20   5.43 |        0.915        1.000        0.780        0.980        0.272        0.589 |       0.980        0.013 |      0.461      0.0014
+aerca_lotka_volterra_ad1      200     40   3.94 |        0.990        1.000        0.340        0.700        0.098        0.272 |       0.490        0.001 |      0.084      0.0001
+aerca_lotka_volterra_ad10     200     40   3.94 |        0.930        1.000        0.625        0.815        0.098        0.272 |       0.790        0.005 |      0.452      0.0005
+swat_a1                        14     51   1.36 |        0.071        0.214        0.000        0.000        0.027        0.079 |       0.071        0.035 |      0.180      0.0036
+dotime_wide                  1000   7-40   1.52 |        0.577        0.749        0.278        0.505        0.079        0.227 |       0.430        0.295 |      0.373      0.0382
+
+Per source family (mean over the family's datasets, so AERCA's variants do not dominate):
+family                         #ds  rootrcd CH@1      dev CH@1  rand_al CH@1  rrcd CellH@10 rand CellH@10  rootAP    base
+causRCA (HIL industrial)         3         0.457         0.132         0.325         0.476         0.628   0.309   0.116
+AERCA (synthetic)                7         0.945         0.749         0.364         0.866         0.022   0.391   0.002
+SWaT.A1 (CPS attacks)            1         0.071         0.000         0.027         0.071         0.035   0.180   0.004
+DoTime-Wide (synthetic SCM)      1         0.577         0.278         0.079         0.430         0.295   0.373   0.038
+
+Single- vs multi-root (n roots = channels with >= 1 root cell), DoTime by intervention type:
+causrca_probe               single-root    26  rootrcd CH@1 0.308  dev 0.231  random 0.111  | CellH@10 0.231 (random 0.293)
+causrca_probe               multi-root      8  rootrcd CH@1 0.000  dev 0.000  random 0.222  | CellH@10 0.125 (random 0.503)
+causrca_hydraulics          single-root    19  rootrcd CH@1 0.211  dev 0.263  random 0.238  | CellH@10 0.263 (random 0.609)
+causrca_hydraulics          multi-root     22  rootrcd CH@1 0.591  dev 0.182  random 0.467  | CellH@10 0.636 (random 0.849)
+causrca_coolant             multi-root     25  rootrcd CH@1 0.720  dev 0.000  random 0.476  | CellH@10 0.760 (random 0.803)
+aerca_linear_ad1            single-root    51  rootrcd CH@1 0.902  dev 0.902  random 0.250  | CellH@10 0.902 (random 0.005)
+aerca_linear_ad1            multi-root    149  rootrcd CH@1 0.960  dev 0.993  random 0.752  | CellH@10 0.953 (random 0.015)
+aerca_linear_ad10           single-root    56  rootrcd CH@1 1.000  dev 0.839  random 0.250  | CellH@10 1.000 (random 0.049)
+aerca_linear_ad10           multi-root    144  rootrcd CH@1 1.000  dev 0.993  random 0.733  | CellH@10 0.986 (random 0.137)
+aerca_nonlinear_ad1         single-root    35  rootrcd CH@1 0.771  dev 0.857  random 0.167  | CellH@10 0.771 (random 0.003)
+aerca_nonlinear_ad1         multi-root    165  rootrcd CH@1 0.982  dev 1.000  random 0.679  | CellH@10 0.982 (random 0.014)
+aerca_lorenz96_ad1          single-root    19  rootrcd CH@1 0.737  dev 0.316  random 0.050  | CellH@10 0.789 (random 0.000)
+aerca_lorenz96_ad1          multi-root    181  rootrcd CH@1 0.906  dev 0.630  random 0.295  | CellH@10 0.939 (random 0.001)
+aerca_lorenz96_ad10         single-root    19  rootrcd CH@1 0.947  dev 0.789  random 0.050  | CellH@10 1.000 (random 0.002)
+aerca_lorenz96_ad10         multi-root    181  rootrcd CH@1 0.912  dev 0.779  random 0.295  | CellH@10 0.978 (random 0.015)
+aerca_lotka_volterra_ad1    multi-root    200  rootrcd CH@1 0.990  dev 0.340  random 0.098  | CellH@10 0.490 (random 0.001)
+aerca_lotka_volterra_ad10   multi-root    200  rootrcd CH@1 0.930  dev 0.625  random 0.098  | CellH@10 0.790 (random 0.005)
+swat_a1                     single-root    11  rootrcd CH@1 0.000  dev 0.000  random 0.020  | CellH@10 0.000 (random 0.029)
+swat_a1                     multi-root      3  rootrcd CH@1 0.333  dev 0.000  random 0.052  | CellH@10 0.333 (random 0.055)
+dotime_wide                 single-root   480  rootrcd CH@1 0.592  dev 0.231  random 0.052  | CellH@10 0.415 (random 0.221)
+dotime_wide                 multi-root    520  rootrcd CH@1 0.563  dev 0.321  random 0.104  | CellH@10 0.444 (random 0.363)
+dotime_wide                 hard/scalar   512  rootrcd CH@1 0.699  dev 0.344  random 0.080  | CellH@10 0.492 (random 0.301)
+dotime_wide                 soft/scalar   308  rootrcd CH@1 0.273  dev 0.130  random 0.079  | CellH@10 0.253 (random 0.296)
+dotime_wide                 time_varying/profile  180  rootrcd CH@1 0.750  dev 0.344  random 0.076  | CellH@10 0.556 (random 0.275)
+
+CH@k: any true root channel among the top-k channels (channel score max_t p_root); CellH@k: any root cell among
+the top-k cells; ties broken at random in expectation; k > C counted as a hit. rootAP: per-sample average precision
+of p_root for root cells vs all other cells, mean over samples; base = mean positive rate (= random AP).
+dev: largest deviation from the median of the first 20% of the sample (robust z), no model.

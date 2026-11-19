@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/chaotic_bank.npz
+data/benchmarks/
+data/rca/
+checkpoints/
+results/
+wandb/
