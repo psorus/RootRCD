@@ -77,14 +77,6 @@ Real root-cause data (`data/rca/`, or `$ROOTRCD_RCA_DATA`), see `rootrcd/dataset
 `meta/labels.json`, `meta/cats_columns.json`, `meta/reference/{3,7}.json`, `inputs/cats-v2/data.csv`,
 `inputs/rca_circa.zip`, `inputs/re1ob/<case>.parquet`.
 
-## Tests of this release
-
-The code was reorganised from the research code it was trained with. Checked:
-* the priors produce bit-identical samples (inputs, labels, masks, metadata and RNG state) to the original
-  for the default mixture and the ablation settings (no lag, short only, at most one anomaly);
-* `anomaly_scores` gives bit-identical scores to the original evaluation code with the paper checkpoint;
-* `train.py`, `make_benchmark.py` and the evaluation scripts run end to end (tiny model, CPU).
-
 ## License
 
 The code is released under the MIT License (`LICENSE`). Vendored code in `rootrcd/_vendor/` and the
