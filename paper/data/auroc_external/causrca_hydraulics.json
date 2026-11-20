@@ -1,0 +1,67 @@
+{
+ "tick: anomalous vs normal": {
+  "n": 41,
+  "pos_rate": 0.39412520832971953,
+  "p_root": {
+   "ROC": 0.8321937791498829,
+   "PR": 0.7745301420085778,
+   "ROC_pooled": 0.832199906215829,
+   "PR_pooled": 0.7819857223790839
+  },
+  "p_anom": {
+   "ROC": 0.8202310086146897,
+   "PR": 0.7681882034604763,
+   "ROC_pooled": 0.8175582276976067,
+   "PR_pooled": 0.7707529958399237
+  }
+ },
+ "cell: root vs non-root anomalous": {
+  "n": 0,
+  "pos_rate": NaN,
+  "p_root": {
+   "ROC": NaN,
+   "PR": NaN,
+   "ROC_pooled": NaN,
+   "PR_pooled": NaN
+  },
+  "p_anom": {
+   "ROC": NaN,
+   "PR": NaN,
+   "ROC_pooled": NaN,
+   "PR_pooled": NaN
+  }
+ },
+ "cell: root vs rest": {
+  "n": 41,
+  "pos_rate": 0.1432455460535318,
+  "p_root": {
+   "ROC": 0.7019125955014669,
+   "PR": 0.32420074741661664,
+   "ROC_pooled": 0.7104598753141308,
+   "PR_pooled": 0.2764610672323867
+  },
+  "p_anom": {
+   "ROC": 0.6956311160983041,
+   "PR": 0.27622561782347577,
+   "ROC_pooled": 0.713840237499564,
+   "PR_pooled": 0.26458939677883675
+  }
+ },
+ "cell: anomalous vs normal": {
+  "n": 41,
+  "pos_rate": 0.1432455460535318,
+  "p_root": {
+   "ROC": 0.7019125955014669,
+   "PR": 0.32420074741661664,
+   "ROC_pooled": 0.7104598753141308,
+   "PR_pooled": 0.2764610672323867
+  },
+  "p_anom": {
+   "ROC": 0.6956311160983041,
+   "PR": 0.27622561782347577,
+   "ROC_pooled": 0.713840237499564,
+   "PR_pooled": 0.26458939677883675
+  }
+ },
+ "_anom_labels": "root only (no affected labels)"
+}

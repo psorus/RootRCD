@@ -76,5 +76,6 @@ def fig_heat():
     save(fig, "auc_overview_heat")
 
 
-fig_dots()
-fig_heat()
+if __name__ == "__main__":
+    fig_dots()
+    fig_heat()
