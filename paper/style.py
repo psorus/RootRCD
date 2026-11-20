@@ -26,7 +26,7 @@ INK, INK2, MUTED, GRID = "#0b0b0b", "#52514e", "#8a8984", "#e4e3df"
 C_ROOT, C_DESC = RED, BLUE
 
 # paper names of the priors (code name -> paper name), in mixture order
-PRIORS = {"timercd": "TimeRCD", "legacy": "Composite", "butterfly": "Amplifying", "chaotic": "Chaotic"}
+PRIORS = {"timercd": "Base", "legacy": "Composite", "butterfly": "Amplifying", "chaotic": "Chaotic"}
 MIX = {"timercd": 0.4, "legacy": 0.3, "butterfly": 0.2, "chaotic": 0.1}
 
 plt.rcParams.update({

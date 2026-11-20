@@ -13,7 +13,7 @@ from style import *
 
 SYN = ["pb2_timercd", "pb2_legacy", "pb2_butterfly", "pb2_chaotic"]
 REAL = ["cats", "circa", "rcaeval"]
-DS_NAME = {"pb2_timercd": "TimeRCD", "pb2_legacy": "Composite", "pb2_butterfly": "Amplifying",
+DS_NAME = {"pb2_timercd": PRIORS["timercd"], "pb2_legacy": "Composite", "pb2_butterfly": "Amplifying",
            "pb2_chaotic": "Chaotic", "syn": "Synthetic (mix)", "cats": "CATS", "circa": "CIRCA", "rcaeval": "RCAEval"}
 SYN_W = {f"pb2_{p}": w for p, w in MIX.items()}
 

@@ -1,3 +1,4 @@
+import sys
 """Ablation transfer matrices: train prior(s) (rows) x evaluation split (columns, partbench2 + mixture).
 Two metrics side by side (tick AP, channel hit@1). Variants: absolute values, difference to the All model."""
 import numpy as np
@@ -61,6 +62,29 @@ def fig_pair(models, name, ylabel, delta=False, width=COL_W, h=4.6):
     if delta: cb.set_label("Δ to All (grey row: absolute)", fontsize=17)
     save(fig, name)
 
+
+def fig_wide(name):
+    """Fig. 3: single prior | leave one prior out side by side, each with VUS-PR and channel hit@1 (full width)."""
+    fig = plt.figure(figsize=(FULL_W, 6.4))
+    norm = plt.Normalize(0, 1)
+    w, gap, x0, y0, h = 0.185, 0.008, 0.075, 0.2, 0.68
+    starts = (x0, x0 + 2 * (w + gap) + 0.075)              # second group shifted: room for its row labels
+    for g, (models, lab) in enumerate(((SINGLE, "single prior"), (LOO, "leave one prior out"))):
+        for c, (met, title) in enumerate(((AD, AD_LABEL), ("ch1", "channel hit@1"))):
+            a = fig.add_axes([starts[g] + c * (w + gap), y0, w, h])
+            heat(a, matrix(list(models), met), list(models.values()), SEQ, norm, "{:.2f}", show_rows=c == 0)
+            a.set_title(title, fontsize=21)
+            if g == 0 and c == 0:
+                a.set_ylabel("trained on")
+        fig.text(starts[g] + w + gap / 2, y0 + h + 0.1, lab, ha="center", va="bottom", fontsize=23, fontweight="bold")
+    cax = fig.add_axes([starts[1] + 2 * w + gap + 0.012, y0, 0.012, h])
+    cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=SEQ), cax=cax)
+    cb.outline.set_visible(False); cb.ax.tick_params(labelsize=17)
+    save(fig, name)
+
+
+if "--wide" in sys.argv:
+    fig_wide("abl_priors_wide"); sys.exit()
 
 fig_pair(SINGLE, "abl_single_prior", "trained on")
 fig_pair(LOO, "abl_leave_one_out", "trained without")

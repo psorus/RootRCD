@@ -1,6 +1,8 @@
 """Non-prior ablations (abl21_*) vs the matched control abl_all_e50: bar plots.
 Synthetic = partbench2 mixture-weighted (40/30/20/10); real world = TSB-AD-M VUS-PR avg5 (max aggregation)."""
+import sys
 import numpy as np
+TALL = "--tall" in sys.argv   # only build the tall Fig. 5 variant
 from style import *
 from abl_data import *
 
@@ -67,8 +69,9 @@ def fig_delta(models, name, height=6.6):
     save(fig, name)
 
 
-fig_abs(OTHER, "abl_other_bars")
-fig_delta(OTHER, "abl_other_bars_delta")
+if not TALL:
+    fig_abs(OTHER, "abl_other_bars")
+    fig_delta(OTHER, "abl_other_bars_delta")
 ALL = {**{k: v for k, v in LOO.items() if k != CONTROL}, **OTHER}
 # fig_delta(ALL, "abl_all_bars_delta", height=9.0)   # LOO models have no external-benchmark RCA runs
 
@@ -92,15 +95,16 @@ def fig_delta_col(models, name):
     save(fig, name)
 
 
-fig_delta_col({m: v.replace(" anomalies only", " only").replace("one anomaly / series", "one anomaly") for m, v in OTHER.items()},
+if not TALL:
+  fig_delta_col({m: v.replace(" anomalies only", " only").replace("one anomaly / series", "one anomaly") for m, v in OTHER.items()},
               "abl_other_bars_delta_col")
 
 
 # column-width variant: absolute values, 2 x 2, control = grey bar on top + dashed line
-def fig_abs_col(models, name):
+def fig_abs_col(models, name, height=9.6):
     names = [CONTROL] + list(models)
     labels = {CONTROL: "all priors (control)", **models}
-    fig, axs = plt.subplots(2, 2, figsize=(COL_W, 9.6), gridspec_kw=dict(wspace=0.1, hspace=0.36))
+    fig, axs = plt.subplots(2, 2, figsize=(COL_W, height), gridspec_kw=dict(wspace=0.1, hspace=0.36))
     y = np.arange(len(names))[::-1]
     for a, (met, title) in zip(axs.flat, PANELS):
         v = np.array([value(m, met) for m in names])
@@ -118,5 +122,8 @@ def fig_abs_col(models, name):
     save(fig, name)
 
 
-fig_abs_col({m: v.replace(" anomalies only", " only").replace("one anomaly / series", "one anomaly") for m, v in OTHER.items()},
-            "abl_other_bars_col")
+COLM = {m: v.replace(" anomalies only", " only").replace("one anomaly / series", "one anomaly") for m, v in OTHER.items()}
+if TALL:   # taller variant for the page layout (Fig. 5); original untouched
+    fig_abs_col(COLM, "abl_other_bars_col_tall", height=11.8)
+else:
+    fig_abs_col(COLM, "abl_other_bars_col")

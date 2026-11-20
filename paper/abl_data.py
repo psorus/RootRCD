@@ -11,9 +11,9 @@ SYN_METRICS = {   # key -> (json section, json key, label, higher is better)
     "ch3": ("hit_all", "hit@3_channel", "channel hit@3", True),
     "false_alarm": ("all", "false_alarm", "false-alarm rate", False),
 }
-SINGLE = {"abl_all_e50": "All", "abl_timercd_e50": "TimeRCD", "abl_legacy_e50": "Composite",
+SINGLE = {"abl_all_e50": "All", "abl_timercd_e50": PRIORS["timercd"], "abl_legacy_e50": "Composite",
           "abl_butterfly_e50": "Amplifying", "abl_chaotic_e50": "Chaotic"}
-LOO = {"abl_all_e50": "All", "abl21_no_timercd": "– TimeRCD", "abl21_no_legacy": "– Composite",
+LOO = {"abl_all_e50": "All", "abl21_no_timercd": "– " + PRIORS["timercd"], "abl21_no_legacy": "– Composite",
        "abl21_no_butterfly": "– Amplifying", "abl21_no_chaotic": "– Chaotic"}
 OTHER = {"abl21_short": "short anomalies only", "abl21_long": "long anomalies only", "abl21_one_anom": "one anomaly / series",
          "abl21_no_lag": "no lag", "abl21_no_recon": "no recon. loss", "abl21_unweighted": "unweighted CE"}

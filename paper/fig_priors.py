@@ -30,8 +30,10 @@ def load(p, i):
     return zs, lab, [r] + [int(c) for c in ds[:NDESC]]
 
 
-def panel(axs, p, i, title, note=None):
+def panel(axs, p, i, title, note=None, compress=False):
     zs, lab, chans = load(p, i)
+    if compress:   # arcsinh: linear near 0, logarithmic for extreme deviations; still one shared scale
+        zs = np.arcsinh(zs)
     lo, hi = min(zs[:, chans].min(), -3), max(zs[:, chans].max(), 3)
     pad = 0.08 * (hi - lo)
     for k, ax in enumerate(axs):
@@ -50,6 +52,10 @@ def panel(axs, p, i, title, note=None):
         else:
             ax.set_xticks([0, 500, 1000]); ax.set_xticklabels(["0", "500", "1000"])
             tl = ax.get_xticklabels(); tl[0].set_ha("left"); tl[-1].set_ha("right")
+    if compress and note:   # short one-line note under the title
+        axs[0].set_title(title, pad=30, fontsize=21)
+        axs[0].text(0.5, 1.02, note, transform=axs[0].transAxes, ha="center", va="bottom", fontsize=17, color=INK2)
+        return
     axs[0].set_title(title, pad=62 if note else 8)
     if note:
         axs[0].text(0.5, 1.03, note, transform=axs[0].transAxes, ha="center", va="bottom", fontsize=17, color=INK2)
@@ -70,7 +76,18 @@ if __name__ == "__main__" and "--contact" in sys.argv:
     fig.savefig(ROOT / f"scratch/contact3_{p}.png", dpi=40); sys.exit()
 
 for a in sys.argv[1:]:
-    k, v = a.split("="); PICK[k] = int(v)
+    if "=" in a:
+        k, v = a.split("="); PICK[k] = int(v)
+
+if "--compact" in sys.argv:
+    # compact full-width variant: arcsinh-compressed shared scale, one-line titles, legend at the bottom
+    NOTE.update(timercd="short spikes, few affected", legacy="effect reaches many channels",
+                butterfly="small root, amplified downstream", chaotic="change of dynamics")
+    fig, axs = plt.subplots(1 + NDESC, 4, figsize=(FULL_W, 4.0), gridspec_kw=dict(hspace=0.05, wspace=0.05))
+    for j, (p, name) in enumerate(PRIORS.items()):
+        panel(axs[:, j], p, PICK[p], name, NOTE[p], compress=True)
+    legend(fig, loc="lower center", bbox_to_anchor=(0.5, -0.13))
+    save(fig, "priors_examples_wide_compact"); sys.exit()
 
 # full width: 1 x 4 columns, 3 channels each
 fig, axs = plt.subplots(1 + NDESC, 4, figsize=(FULL_W, 6.4), gridspec_kw=dict(hspace=0.08, wspace=0.07))
